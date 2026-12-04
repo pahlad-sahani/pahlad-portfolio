@@ -290,7 +290,6 @@ nav a.active {
 
 /* ================= Projects Section & Lightbox ================= */
 .projects-section{
-  padding: clamp(3rem, 8vw, 6rem) 5%;
   background: linear-gradient(135deg, #0f0c29, #1a1a2e);
   position: relative;
   overflow: hidden;
@@ -475,7 +474,6 @@ nav a.active {
 
 /* ================= Skills Section ================= */
 .skills-section {
-  padding: clamp(3rem, 8vw, 6rem) 5%;
   background: linear-gradient(135deg, #0f0c29, #1a1a2e);
   position: relative;
   overflow: hidden;
@@ -630,7 +628,6 @@ nav a.active {
 
 /* ================= Achievements Section ================= */
 #achievements {
-  padding: clamp(3rem, 8vw, 6rem) 3%;
   background: linear-gradient(135deg, #0f0c29, #1a1a2e);
   position: relative;
   overflow: hidden;
@@ -784,7 +781,6 @@ nav a.active {
 
 /* ================= Experience Section ================= */
 .experience-section {
-  padding: clamp(3rem, 8vw, 6rem) 5%;
   background: #0f0c29;
   position: relative;
   overflow: hidden;
@@ -961,7 +957,6 @@ nav a.active {
 
 /* ================= Services Section ================= */
 .services {
-  padding: clamp(4rem, 10vw, 8rem) 5%;
   background: linear-gradient(135deg, #0f0c29, #1a1a2e);
   position: relative;
   overflow: hidden;
